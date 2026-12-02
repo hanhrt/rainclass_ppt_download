@@ -1,4 +1,5 @@
 .venv/
+.venv-backup-*/
 .state/
 __pycache__/
 *.py[cod]
